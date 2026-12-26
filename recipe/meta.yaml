@@ -4,7 +4,7 @@
 
 package:
   name: r-networktoolbox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: b5fe93700d9afcbd524701f24a2f869359cb39b6e44b187c68e0a3d612e6352c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
